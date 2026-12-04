@@ -1,0 +1,27 @@
+# Exact versions used to develop and test this project. Requires Python >= 3.12.
+# Core numerics / vision
+numpy==2.5.4
+opencv-python-headless==5.0.0.93
+pillow==13.0.0
+scipy==1.18.1
+# Phase 1 - scraping and zero-shot annotation
+playwright==1.63.0
+torch==2.15.0
+torchvision==0.29.2
+transformers==5.25.1
+huggingface_hub==2.5.0
+tokenizers==0.23.3
+safetensors==0.8.0
+# Phase 2 - experiment tracking
+tensorboard==2.22.0
+wandb==0.31.3
+# Phase 3 - RAG auditor
+sentence-transformers==6.3.0
+scikit-learn==1.9.1
+anthropic==2.16.0
+openai==3.62.2
+# Development / tests (HTTP mocking for the LLM SDK tests)
+httpx==0.29.0
+httpx2==2.17.0
+pytest==9.2.0
+ruff==0.17.6

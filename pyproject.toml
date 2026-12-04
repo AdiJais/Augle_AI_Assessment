@@ -1,0 +1,18 @@
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "N", "I", "B"]
+ignore = [
+    "B905",  # zip(strict=) - lengths are guaranteed equal by construction
+    "N812",  # `import torch.nn.functional as F` is the PyTorch idiom
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["N814"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = ["ignore::DeprecationWarning", "ignore::UserWarning"]

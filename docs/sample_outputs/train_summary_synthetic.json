@@ -1,0 +1,16 @@
+{
+  "best_epoch": 36,
+  "best_val_loss": 1.8049979209899902,
+  "best_val_ap50": 0.5743433810771272,
+  "epochs_run": 40,
+  "stopped_early": false,
+  "parameters": 1378007,
+  "train_images": 48,
+  "val_images": 12,
+  "class_names": [
+    "robot arm",
+    "gripper"
+  ],
+  "device": "cpu",
+  "wall_time_s": 62.9
+}
